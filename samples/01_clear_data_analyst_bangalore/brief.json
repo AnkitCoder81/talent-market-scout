@@ -1,0 +1,247 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-13T05:05:52+00:00",
+  "summary": "Bangalore’s data‑analysis market currently shows 61 active postings for Data Analyst roles, posted by 54 different employers. The majority of listings are recent, with a median age of about 10 days and two‑thirds under two weeks old. Salaries are disclosed in only a handful of ads, with a median of ₹12.8 lakh per year.",
+  "insights": [
+    {
+      "finding": "61 relevant postings were analysed (from 61 unique postings fetched), spread across 54 named employers.",
+      "confidence": "High",
+      "n_postings": 61,
+      "basis": "n=61 >= 50 postings"
+    },
+    {
+      "finding": "The jobs API lists about 62 live postings matching \"Data Analyst\" in Bangalore over the last 30 days (that search alone); this brief analyses the 61 relevant postings collected across all searched title variants.",
+      "confidence": "Medium",
+      "n_postings": 62,
+      "basis": "total is API-reported and includes loosely matched titles; not independently verified"
+    },
+    {
+      "finding": "66% of postings are under 14 days old; median posting age is 9.8 days.",
+      "confidence": "High",
+      "n_postings": 61,
+      "basis": "n=61 >= 50 postings"
+    },
+    {
+      "finding": "Top hiring employers: Eurofins GSC IT DC (3), BlackRock (2), Smiths Detection (2). The largest single employer accounts for 5% of postings.",
+      "confidence": "High",
+      "n_postings": 61,
+      "basis": "n=61 >= 50 postings"
+    },
+    {
+      "finding": "6 of 61 postings (10%) disclose pay. 0 API-estimated and 0 inconsistent salaries were excluded.",
+      "confidence": "High",
+      "n_postings": 61,
+      "basis": "n=61 >= 50 postings"
+    },
+    {
+      "finding": "Disclosed annual pay: median ₹12.8 lakh, middle 50% between ₹11.0 lakh and ₹15.6 lakh (INR per year).",
+      "confidence": "Low",
+      "n_postings": 6,
+      "basis": "only 6 postings disclose pay (< 10)"
+    },
+    {
+      "finding": "Most requested skills (each counted once per posting): SQL (10%), Python (5%), Spark (3%), Power BI (3%), Data Science (3%), Cloud-Based Data Platforms (2%). These shares are lower bounds, because the API returns only short ad snippets.",
+      "confidence": "Medium",
+      "n_postings": 61,
+      "basis": "n=61 >= 50 postings; capped at Medium because ads are short API snippets (median 500 characters)"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "low": 1100000.0,
+      "median": 1280000.0,
+      "high": 1560000.0,
+      "currency": "INR",
+      "period": "year",
+      "n_postings": 6
+    },
+    "lead_skills": [
+      "SQL",
+      "Python",
+      "Spark",
+      "Power BI",
+      "Data Science",
+      "Cloud-Based Data Platforms",
+      "SAS",
+      "PL/SQL"
+    ],
+    "notes": "Highlight SQL and Python as core requirements, and mention experience with Spark, Power BI and Data Science. Because salary information appears in only 10% of ads, note the median disclosed pay of ₹12.8 lakh per year but indicate that compensation may vary."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "The rating is Competitive because 54 distinct employers are hiring and two‑thirds of postings are less than 14 days old."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "postings_fetched": 61,
+    "postings_relevant": 61,
+    "postings_analysed": 61,
+    "retries_used": 0,
+    "search_queries": [
+      "data analyst|bangalore|in|30"
+    ],
+    "assumptions": [],
+    "warnings": [
+      "8 LLM-extracted skill mentions were dropped because the posting text did not contain them"
+    ],
+    "data_source": "adzuna"
+  },
+  "metrics": {
+    "n_fetched": 61,
+    "n_relevant": 61,
+    "n_analysed": 61,
+    "currency": "INR",
+    "recency": {
+      "n_with_date": 61,
+      "median_age_days": 9.8,
+      "share_14d": 0.656,
+      "share_30d": 0.967
+    },
+    "employers": {
+      "unique": 54,
+      "top": [
+        {
+          "name": "Eurofins GSC IT DC",
+          "postings": 3
+        },
+        {
+          "name": "BlackRock",
+          "postings": 2
+        },
+        {
+          "name": "Smiths Detection",
+          "postings": 2
+        },
+        {
+          "name": "Euromonitor",
+          "postings": 2
+        },
+        {
+          "name": "JPMorganChase",
+          "postings": 2
+        }
+      ],
+      "top_share": 0.049
+    },
+    "common_titles": [
+      "Data Analyst",
+      "Senior Data Analyst",
+      "Analyst, Data Management",
+      "Analyst Planview Platform Data & Reporting",
+      "Senior Analyst, Data Automation",
+      "Data Management Analyst",
+      "Clinical Data Analyst II",
+      "GIS Analyst - Data Solutions"
+    ],
+    "salary": {
+      "n_disclosed": 6,
+      "n_predicted_excluded": 0,
+      "n_inconsistent_excluded": 0,
+      "n_missing": 55,
+      "disclosure_rate": 0.098,
+      "periods_inferred": {
+        "annual": 6
+      },
+      "currency": "INR",
+      "period": "year",
+      "median": 1280000.0,
+      "p25": 1100000.0,
+      "p75": 1560000.0,
+      "min": 600000.0,
+      "max": 1950000.0,
+      "spread_ratio": 0.359
+    },
+    "skills": {
+      "median_text_chars": 500,
+      "n_postings_with_skills": 61,
+      "coverage": 1.0,
+      "median_skills_per_posting": 0.0,
+      "top": [
+        {
+          "skill": "SQL",
+          "postings": 6,
+          "share": 0.098
+        },
+        {
+          "skill": "Python",
+          "postings": 3,
+          "share": 0.049
+        },
+        {
+          "skill": "Spark",
+          "postings": 2,
+          "share": 0.033
+        },
+        {
+          "skill": "Power BI",
+          "postings": 2,
+          "share": 0.033
+        },
+        {
+          "skill": "Data Science",
+          "postings": 2,
+          "share": 0.033
+        },
+        {
+          "skill": "Cloud-Based Data Platforms",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "SAS",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "PL/SQL",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "GIS tools",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "AWS",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "Data Modelling",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "Data Engineering Concepts",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "Salesforce",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "Cloud Platforms",
+          "postings": 1,
+          "share": 0.016
+        },
+        {
+          "skill": "Python Scripts",
+          "postings": 1,
+          "share": 0.016
+        }
+      ]
+    },
+    "market_total": {
+      "what": "Data Analyst",
+      "where": "Bangalore",
+      "country": "in",
+      "days": 30,
+      "total": 62
+    }
+  }
+}

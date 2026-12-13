@@ -1,0 +1,251 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "generated_at": "2026-12-13T05:22:23+00:00",
+  "summary": "The Texas market currently hosts 47 relevant Software Engineer postings, with a median posting age of 4.8 days and 83% of listings less than two weeks old. Employers range from data annotation firms to large tech companies, reflecting a diverse set of opportunities across the state.",
+  "insights": [
+    {
+      "finding": "47 relevant postings were analysed (from 49 unique postings fetched), spread across 17 named employers.",
+      "confidence": "Medium",
+      "n_postings": 47,
+      "basis": "n=47 is between 15 and 49"
+    },
+    {
+      "finding": "The jobs API lists about 1,254 live postings matching \"Software Engineer\" in Texas over the last 30 days (that search alone); this brief analyses the 47 relevant postings collected across all searched title variants.",
+      "confidence": "Medium",
+      "n_postings": 1254,
+      "basis": "total is API-reported and includes loosely matched titles; not independently verified"
+    },
+    {
+      "finding": "83% of postings are under 14 days old; median posting age is 4.8 days.",
+      "confidence": "Medium",
+      "n_postings": 47,
+      "basis": "n=47 is between 15 and 49"
+    },
+    {
+      "finding": "Top hiring employers: DataAnnotation (10), Housecall Pro (6), Judge Group, Inc. (4). The largest single employer accounts for 21% of postings.",
+      "confidence": "Medium",
+      "n_postings": 47,
+      "basis": "n=47 is between 15 and 49"
+    },
+    {
+      "finding": "7 of 47 postings (15%) disclose pay. 40 API-estimated and 0 inconsistent salaries were excluded.",
+      "confidence": "Medium",
+      "n_postings": 47,
+      "basis": "n=47 is between 15 and 49"
+    },
+    {
+      "finding": "Disclosed annual pay: median $188,000, middle 50% between $168,000 and $215,000 (USD per year).",
+      "confidence": "Low",
+      "n_postings": 7,
+      "basis": "only 7 postings disclose pay (< 10)"
+    },
+    {
+      "finding": "Most requested skills (each counted once per posting): Linux (8%), C++ (6%), Fivetran (6%), dbt (6%), Microservices (4%), AWS Cloud (4%). These shares are lower bounds, because the API returns only short ad snippets.",
+      "confidence": "Medium",
+      "n_postings": 47,
+      "basis": "n=47 is between 15 and 49; capped at Medium because ads are short API snippets (median 500 characters)"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "low": 168000.0,
+      "median": 188000.0,
+      "high": 215000.0,
+      "currency": "USD",
+      "period": "year",
+      "n_postings": 7
+    },
+    "lead_skills": [
+      "Linux",
+      "C++",
+      "Fivetran",
+      "dbt",
+      "Microservices",
+      "AWS Cloud",
+      "Java",
+      "Spring Boot"
+    ],
+    "notes": "Highlight the competitive nature of the market and position the salary range using the disclosed median of $188,000, with a quartile spread from $168,000 to $215,000; note that pay data appears in only 7 postings (15%), so be transparent about limited compensation signals."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "The market is rated Competitive due to a high posting volume of 1,254 live listings and 83% of postings being under 14 days old."
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "Which engineering discipline are you looking for (e.g., software, civil, mechanical, electrical, etc.)?",
+        "answer": "software engineer",
+        "vague": false
+      }
+    ],
+    "postings_fetched": 49,
+    "postings_relevant": 47,
+    "postings_analysed": 47,
+    "retries_used": 0,
+    "search_queries": [
+      "software engineer|texas|us|30"
+    ],
+    "assumptions": [],
+    "warnings": [],
+    "data_source": "adzuna"
+  },
+  "metrics": {
+    "n_fetched": 49,
+    "n_relevant": 47,
+    "n_analysed": 47,
+    "currency": "USD",
+    "recency": {
+      "n_with_date": 47,
+      "median_age_days": 4.8,
+      "share_14d": 0.83,
+      "share_30d": 1.0
+    },
+    "employers": {
+      "unique": 17,
+      "top": [
+        {
+          "name": "DataAnnotation",
+          "postings": 10
+        },
+        {
+          "name": "Housecall Pro",
+          "postings": 6
+        },
+        {
+          "name": "Judge Group, Inc.",
+          "postings": 4
+        },
+        {
+          "name": "Apex Systems",
+          "postings": 4
+        },
+        {
+          "name": "IBM",
+          "postings": 4
+        }
+      ],
+      "top_share": 0.213
+    },
+    "common_titles": [
+      "Software Engineer",
+      "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+      "Software Engineer (part-time work from home) - AI Trainer",
+      "Senior Software Engineer",
+      "Staff Software Engineer",
+      "Architect Software Engineer",
+      "Senior Staff Software Engineer",
+      "Confluent - Staff Software Engineer - Infrastructure"
+    ],
+    "salary": {
+      "n_disclosed": 7,
+      "n_predicted_excluded": 40,
+      "n_inconsistent_excluded": 0,
+      "n_missing": 0,
+      "disclosure_rate": 0.149,
+      "periods_inferred": {
+        "annual": 7
+      },
+      "currency": "USD",
+      "period": "year",
+      "median": 188000.0,
+      "p25": 168000.0,
+      "p75": 215000.0,
+      "min": 135000.0,
+      "max": 230000.0,
+      "spread_ratio": 0.25
+    },
+    "skills": {
+      "median_text_chars": 500,
+      "n_postings_with_skills": 47,
+      "coverage": 1.0,
+      "median_skills_per_posting": 0.0,
+      "top": [
+        {
+          "skill": "Linux",
+          "postings": 4,
+          "share": 0.085
+        },
+        {
+          "skill": "C++",
+          "postings": 3,
+          "share": 0.064
+        },
+        {
+          "skill": "Fivetran",
+          "postings": 3,
+          "share": 0.064
+        },
+        {
+          "skill": "dbt",
+          "postings": 3,
+          "share": 0.064
+        },
+        {
+          "skill": "Microservices",
+          "postings": 2,
+          "share": 0.043
+        },
+        {
+          "skill": "AWS Cloud",
+          "postings": 2,
+          "share": 0.043
+        },
+        {
+          "skill": "Java",
+          "postings": 2,
+          "share": 0.043
+        },
+        {
+          "skill": "Spring Boot",
+          "postings": 2,
+          "share": 0.043
+        },
+        {
+          "skill": "C",
+          "postings": 2,
+          "share": 0.043
+        },
+        {
+          "skill": "S3",
+          "postings": 1,
+          "share": 0.021
+        },
+        {
+          "skill": "REST APIs",
+          "postings": 1,
+          "share": 0.021
+        },
+        {
+          "skill": "ECS",
+          "postings": 1,
+          "share": 0.021
+        },
+        {
+          "skill": "Lambda",
+          "postings": 1,
+          "share": 0.021
+        },
+        {
+          "skill": "SNS",
+          "postings": 1,
+          "share": 0.021
+        },
+        {
+          "skill": "Java J2EE",
+          "postings": 1,
+          "share": 0.021
+        }
+      ]
+    },
+    "market_total": {
+      "what": "Software Engineer",
+      "where": "Texas",
+      "country": "us",
+      "days": 30,
+      "total": 1254
+    }
+  }
+}
